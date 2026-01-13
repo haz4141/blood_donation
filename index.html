@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Blood Donation Finder - Find donation centers, check eligibility, and learn about blood donation.">
+    <title>Blood Donation Finder - Save Lives</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">🩸 Blood<span>Donor</span></a>
+            <div class="nav-links">
+                <a href="#eligibility">Eligibility</a>
+                <a href="#compatibility">Blood Types</a>
+                <a href="#tracker">My Tracker</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <span class="badge">❤️ Save Lives</span>
+            <h1>Blood <span class="gradient-text">Donation</span> Finder</h1>
+            <p class="subtitle">Every donation can save up to 3 lives. Check your eligibility, find donation centers,
+                and track your donations.</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num">3</span>
+                    <span class="stat-label">Lives Saved Per Donation</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">56</span>
+                    <span class="stat-label">Days Between Donations</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">1</span>
+                    <span class="stat-label">Pint Per Donation</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="eligibility" class="eligibility-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">CHECK ELIGIBILITY</span>
+                <h2>Can You Donate?</h2>
+            </div>
+            <div class="eligibility-card">
+                <form id="eligibilityForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Age</label>
+                            <input type="number" id="age" placeholder="Your age" min="16" max="100" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Weight (kg)</label>
+                            <input type="number" id="weight" placeholder="Your weight" min="30" max="200" required>
+                        </div>
+                    </div>
+
+                    <div class="checklist">
+                        <h4>Please confirm the following:</h4>
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="check1">
+                            <span>I am feeling healthy today</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="check2">
+                            <span>I have not donated blood in the last 56 days</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="check3">
+                            <span>I have not had a tattoo or piercing in the last 6 months</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="check4">
+                            <span>I have not traveled to malaria-risk areas recently</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Check My Eligibility</button>
+                </form>
+
+                <div class="result-box" id="eligibilityResult"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="compatibility" class="compatibility-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">BLOOD TYPES</span>
+                <h2>Blood Type Compatibility</h2>
+            </div>
+
+            <div class="blood-type-selector">
+                <p>Select your blood type to see who you can donate to and receive from:</p>
+                <div class="blood-buttons">
+                    <button class="blood-btn" data-type="A+">A+</button>
+                    <button class="blood-btn" data-type="A-">A-</button>
+                    <button class="blood-btn" data-type="B+">B+</button>
+                    <button class="blood-btn" data-type="B-">B-</button>
+                    <button class="blood-btn" data-type="AB+">AB+</button>
+                    <button class="blood-btn" data-type="AB-">AB-</button>
+                    <button class="blood-btn" data-type="O+">O+</button>
+                    <button class="blood-btn" data-type="O-">O-</button>
+                </div>
+            </div>
+
+            <div class="compatibility-result" id="compatibilityResult">
+                <p class="placeholder">Select a blood type above to see compatibility</p>
+            </div>
+
+            <div class="blood-facts">
+                <div class="fact-card">
+                    <div class="fact-icon">🌟</div>
+                    <h3>O- Universal Donor</h3>
+                    <p>O negative blood can be given to anyone. Only 7% of population has this type.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">🏆</div>
+                    <h3>AB+ Universal Receiver</h3>
+                    <p>AB positive can receive blood from any type. Only 3% of population has this type.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">💉</div>
+                    <h3>Most Common</h3>
+                    <p>O+ is the most common blood type (38%), followed by A+ (34%).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tracker" class="tracker-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">MY TRACKER</span>
+                <h2>Donation Tracker</h2>
+            </div>
+
+            <div class="tracker-grid">
+                <div class="tracker-form-card">
+                    <h3>Log New Donation</h3>
+                    <form id="donationForm">
+                        <div class="form-group">
+                            <label>Donation Date</label>
+                            <input type="date" id="donationDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Location</label>
+                            <input type="text" id="donationLocation" placeholder="Hospital or blood bank name">
+                        </div>
+                        <div class="form-group">
+                            <label>Notes (optional)</label>
+                            <input type="text" id="donationNotes" placeholder="Any notes">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Add Donation</button>
+                    </form>
+                </div>
+
+                <div class="tracker-stats-card">
+                    <h3>Your Stats</h3>
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <span class="stat-value" id="totalDonations">0</span>
+                            <span class="stat-label">Total Donations</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-value" id="livesSaved">0</span>
+                            <span class="stat-label">Lives Saved</span>
+                        </div>
+                    </div>
+                    <div class="next-donation">
+                        <h4>Next Eligible Date</h4>
+                        <p id="nextDonation">No donations logged yet</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="donations-list">
+                <h3>Donation History</h3>
+                <div id="donationHistory">
+                    <p class="empty-state">No donations logged yet. Start tracking your donations!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 BloodDonor. Made with ❤️ to save lives.</p>
+            <small>This is an educational tool. Please consult with medical professionals for actual donation
+                eligibility.</small>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
